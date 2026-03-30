@@ -1,0 +1,1 @@
+This C program reads numbers from a file, creates child processes, and uses pipes for parent‑child communication. Each child checks whether a number is prime, sleeps briefly, and returns the result. The parent collects outputs and prints primality results for all values.
